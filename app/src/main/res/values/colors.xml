@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rb_blue">#1677FF</color>
+    <color name="rb_navy">#08111B</color>
+    <color name="rb_surface">#111F2D</color>
+    <color name="rb_white">#FFFFFF</color>
+    <color name="rb_muted">#9DB0C1</color>
+    <color name="rb_red">#FF5964</color>
+</resources>
